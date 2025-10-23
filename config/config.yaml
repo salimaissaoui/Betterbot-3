@@ -1,0 +1,61 @@
+# IBKR Data Toolkit Configuration
+
+# IBKR Connection Settings
+ibkr:
+  host: "127.0.0.1"
+  port: 7497  # TWS live port (7496 for paper, 4001/4002 for Gateway)
+  client_id: 1
+  timeout: 60
+
+# Data Fetching Settings
+data_fetching:
+  default_symbols:
+    - "AAPL"
+    - "MSFT"
+    - "GOOGL"
+    - "TSLA"
+    - "AMZN"
+
+  default_duration: "1 Y"
+  default_bar_size: "1 day"
+  default_what_to_show: "TRADES"
+  default_exchange: "SMART"
+  default_currency: "USD"
+  use_rth: true  # Regular Trading Hours only
+  request_delay: 0.5  # Seconds between requests
+
+# Data Cleaning Settings
+data_cleaning:
+  handle_missing: "interpolate"  # interpolate, ffill, drop
+  handle_outliers: "cap"  # cap, remove, interpolate
+  outlier_method: "iqr"  # iqr, zscore
+  outlier_threshold: 3  # For zscore method
+
+  add_features: true
+  add_technical: true
+  add_time_features: true
+  normalize: "robust"  # standard, robust, null
+
+  # Technical Indicators
+  technical_indicators:
+    moving_averages: [10, 20, 50]
+    ema_periods: [12, 26]
+    rsi_period: 14
+    macd_periods: [12, 26, 9]
+    bollinger_period: 20
+    atr_period: 14
+
+# File Settings
+files:
+  raw_data_dir: "data/raw"
+  cleaned_data_dir: "data/cleaned"
+  processed_data_dir: "data/processed"
+  logs_dir: "logs"
+  reports_dir: "reports"
+
+# Logging Settings
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file_logging: true
+  console_logging: true

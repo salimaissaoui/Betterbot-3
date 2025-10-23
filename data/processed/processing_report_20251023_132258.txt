@@ -1,0 +1,76 @@
+BATCH PROCESSING REPORT
+==================================================
+
+Timestamp: 2025-10-23T13:22:58.929772
+Input Directory: C:\Users\salim\Downloads\Betterbot 3\data\cleaned
+Output Directory: C:\Users\salim\Downloads\Betterbot 3\data\processed
+
+SUMMARY
+--------------------
+Total Files Processed: 10
+Successful: 10
+Failed: 0
+Total Indicators Added: 500
+
+DETAILED RESULTS
+--------------------
+
+File: cleaned_raw_data_AAPL_20251022_214147.csv
+Symbol: AAPL
+Success: True
+Indicators Added: 50
+Final Shape: (63, 142)
+
+File: cleaned_raw_data_AAPL_20251023_132254.csv
+Symbol: AAPL
+Success: True
+Indicators Added: 50
+Final Shape: (63, 142)
+
+File: cleaned_raw_data_AMZN_20251022_214147.csv
+Symbol: AMZN
+Success: True
+Indicators Added: 50
+Final Shape: (63, 142)
+
+File: cleaned_raw_data_AMZN_20251023_132254.csv
+Symbol: AMZN
+Success: True
+Indicators Added: 50
+Final Shape: (63, 142)
+
+File: cleaned_raw_data_GOOGL_20251022_214147.csv
+Symbol: GOOGL
+Success: True
+Indicators Added: 50
+Final Shape: (63, 142)
+
+File: cleaned_raw_data_MSFT_20251023_132254.csv
+Symbol: MSFT
+Success: True
+Indicators Added: 50
+Final Shape: (63, 142)
+
+File: cleaned_raw_data_GOOGL_20251023_132254.csv
+Symbol: GOOGL
+Success: True
+Indicators Added: 50
+Final Shape: (63, 142)
+
+File: cleaned_raw_data_MSFT_20251022_214147.csv
+Symbol: MSFT
+Success: True
+Indicators Added: 50
+Final Shape: (63, 142)
+
+File: cleaned_raw_data_TSLA_20251022_214147.csv
+Symbol: TSLA
+Success: True
+Indicators Added: 50
+Final Shape: (63, 142)
+
+File: cleaned_raw_data_TSLA_20251023_132254.csv
+Symbol: TSLA
+Success: True
+Indicators Added: 50
+Final Shape: (63, 142)

@@ -1,0 +1,6 @@
+symbol,buy_signals,sell_signals,total_signals,signal_frequency
+AAPL,1,0,1,0.015873015873015872
+AMZN,0,6,6,0.09523809523809523
+GOOGL,0,0,0,0.0
+MSFT,1,0,1,0.015873015873015872
+TSLA,0,0,0,0.0
